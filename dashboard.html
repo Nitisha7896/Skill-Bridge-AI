@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+   <link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap"
+rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+
+    <h2 class="logo">SkillBridge AI</h2>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="roadmap.html">Roadmap</a></li>
+    </ul>
+</nav>
+    <div class="container">
+        <p>Welcome to your personalized career journey.</p>
+        <h1>Career Dashboard</h1>
+
+        <div class="card">
+
+            <h2 id="careerTitle"></h2>
+
+            <div class="dashboard-grid">
+
+                <div class="box">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png"
+width="80">
+                    <h3>Skill Gap Analysis</h3>
+
+                    <p>
+                        Check missing skills for your career.
+                    </p>
+                </div>
+
+                <div class="box">
+                    <i class="fa-solid fa-file"></i>
+                    <h3>Resume Analysis</h3>
+
+                    <p>
+                        Improve your resume profile.
+                    </p>
+                </div>
+
+                <div class="box">
+                    <i class="fa-solid fa-user-tie"></i>
+                    <h3>Mock Interviews</h3>
+
+                    <p>
+                        Practice interview questions.
+                    </p>
+                </div>
+
+                <div class="box">
+                    <i class="fa-solid fa-road"></i>
+                    <h3>Roadmap</h3>
+
+                    <p>
+                        View your learning roadmap.
+                    </p>
+
+                    <button onclick="openRoadmap()">
+                        View Roadmap
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+    <div class="stats">
+
+    <div class="stat-card">
+        <h2>500+</h2>
+        <p>Students Guided</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>50+</h2>
+        <p>Career Paths</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>95%</h2>
+        <p>Success Rate</p>
+    </div>
+
+</div>
+<canvas id="myChart"></canvas>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="app.js"></script>
+<footer>
+    <p>SkillBridge AI © 2026</p>
+</footer>
+</body>
+</html>
